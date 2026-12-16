@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T00:00:00Z",
+  "title": "Design System: KhataSync",
+  "extensions": {
+    "colorMeta": {
+      "haldi": { "role": "primary", "displayName": "Haldi Yellow", "canonical": "#f2b91d", "tonalRamp": ["#3a2a00", "#5c4300", "#8a6500", "#b88a05", "#d9a210", "#f2b91d", "#f8d670", "#fdf1c9"] },
+      "haldi-deep": { "role": "primary", "displayName": "Haldi Deep", "canonical": "#d9a210" },
+      "haldi-wash": { "role": "primary", "displayName": "Haldi Wash", "canonical": "#fdf1c9" },
+      "green": { "role": "secondary", "displayName": "Bottle Green", "canonical": "#13603f", "tonalRamp": ["#0a3523", "#0e4f33", "#13603f", "#2b7a57", "#559a79", "#8fc0a6", "#bfdccc", "#dcefe4"] },
+      "red": { "role": "secondary", "displayName": "Sindoor Red", "canonical": "#c21e2a", "tonalRamp": ["#5e0b12", "#7d1018", "#a3161f", "#c21e2a", "#d9545c", "#eb9a9d", "#f0b6b3", "#fbe3e2"] },
+      "amber-field": { "role": "secondary", "displayName": "Kesar Amber Field", "canonical": "#b86e00", "tonalRamp": ["#3d2300", "#5a3400", "#9a5800", "#b86e00", "#d28f2e", "#e7b672", "#f4d6a8", "#fbecd2"] },
+      "amber": { "role": "secondary", "displayName": "Kesar Amber Text", "canonical": "#9a5800" },
+      "indigo": { "role": "tertiary", "displayName": "Shutter Indigo", "canonical": "#2a3f8f", "tonalRamp": ["#141f4a", "#1c2c69", "#2a3f8f", "#4a5fab", "#7586c4", "#a3b0dc", "#b9c4ec", "#e2e7f7"] },
+      "ink": { "role": "neutral", "displayName": "Board Black", "canonical": "#1c1a17", "tonalRamp": ["#1c1a17", "#2f2918", "#47443d", "#66625a", "#807b70", "#a8a499", "#cfd6ce", "#f6f8f4"] },
+      "ink-2": { "role": "neutral", "displayName": "Smoke Ink", "canonical": "#47443d" },
+      "ink-3": { "role": "neutral", "displayName": "Dust Ink", "canonical": "#66625a" },
+      "plate-cream": { "role": "neutral", "displayName": "Plate Cream", "canonical": "#e9dfc4" },
+      "wall": { "role": "neutral", "displayName": "Lime Wash Wall", "canonical": "#eaeee8" },
+      "wall-2": { "role": "neutral", "displayName": "Wall Shadow", "canonical": "#dde3dc" },
+      "board": { "role": "neutral", "displayName": "Board Off-White", "canonical": "#f6f8f4" },
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#ffffff" },
+      "line": { "role": "neutral", "displayName": "Lime Hairline", "canonical": "#cfd6ce" },
+      "green-wash": { "role": "secondary", "displayName": "Green Wash", "canonical": "#dcefe4" },
+      "red-wash": { "role": "secondary", "displayName": "Red Wash", "canonical": "#fbe3e2" },
+      "amber-wash": { "role": "secondary", "displayName": "Amber Wash", "canonical": "#fbecd2" },
+      "indigo-wash": { "role": "tertiary", "displayName": "Indigo Wash", "canonical": "#e2e7f7" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Plate Numeral", "purpose": "The one painted number per screen, with a 2px hard letter shadow." },
+      "display-sign": { "displayName": "Sign Board", "purpose": "Login board and projector wall sign; 3px red letter shadow." },
+      "headline": { "displayName": "Shop Name", "purpose": "Shop name in the haldi top bar." },
+      "score": { "displayName": "Score Chip", "purpose": "Band-coloured credit score chip." },
+      "title": { "displayName": "Section Head", "purpose": "Section heads in Hind 700." },
+      "body": { "displayName": "Body", "purpose": "All UI text; tabular numerals on." },
+      "label": { "displayName": "Label", "purpose": "Plate and field labels, sentence case." },
+      "meta": { "displayName": "Meta", "purpose": "Row meta, asides, hints." },
+      "tab": { "displayName": "Tab Label", "purpose": "Bottom tab bar labels." }
+    },
+    "shadows": [
+      { "name": "resting", "value": "0 1px 2px rgb(28 26 23 / 0.07), 0 3px 10px rgb(28 26 23 / 0.05)", "purpose": "Plates, map, selected segment." },
+      { "name": "lifted", "value": "0 2px 4px rgb(28 26 23 / 0.1), 0 10px 28px rgb(28 26 23 / 0.12)", "purpose": "Floating controls: mic disc, composer, toasts, phone column on wide screens." },
+      { "name": "painted-letter", "value": "text-shadow: 2px 2px 0 var(--plate-shadow)", "purpose": "Plate numerals only (3px on sign boards); band-specific dark shadow." },
+      { "name": "plate-keyline", "value": "outline: 1.5px solid color-mix(in srgb, var(--plate-fg) 70%, transparent); outline-offset: -6px", "purpose": "Inset painted keyline on plates and sign boards." },
+      { "name": "focus", "value": "outline: 3px solid #1c1a17; outline-offset: 2px", "purpose": "Global focus-visible; inputs use ink border plus 3px haldi-wash halo." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "All state transitions (ease-out-expo)." },
+      { "name": "button", "value": "150ms background, 120ms transform", "purpose": "Button hover and 1px press." },
+      { "name": "mic-press", "value": "160ms scale(0.94)", "purpose": "Tab bar mic disc press." },
+      { "name": "mic-ring", "value": "1.1s infinite ring pulse, scale 0.9 to 1.25", "purpose": "Recording state on the composer mic." },
+      { "name": "toast-in", "value": "240ms translateY(8px) to 0, fade", "purpose": "Toast entry." },
+      { "name": "meter", "value": "400ms width", "purpose": "Meter and pool tier fill." },
+      { "name": "reduced-motion", "value": "all animation and transition durations 0.01ms", "purpose": "prefers-reduced-motion: reduce." }
+    ],
+    "breakpoints": [
+      { "name": "phone-frame", "value": "560px" },
+      { "name": "supplier-two-pane", "value": "900px" },
+      { "name": "wall-sign", "value": "1100px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Plate",
+      "kind": "custom",
+      "refersTo": "plate",
+      "description": "The painted signboard number; one per screen. Band variants good, watch, risky, haldi, indigo.",
+      "html": "<section class=\"ds-plate\"><div class=\"ds-plate-label\">Sales today</div><span class=\"ds-plate-num\">₹2,255</span><div class=\"ds-plate-sub\">7 bills, ₹72 on udhaar</div></section><section class=\"ds-plate ds-plate-risky\" style=\"margin-top:12px\"><div class=\"ds-plate-label\">Credit score</div><span class=\"ds-plate-num\">412</span><div class=\"ds-plate-sub\">Risky: ₹4,352 overdue 56 days</div></section>",
+      "css": ".ds-plate { --plate-bg: #1c1a17; --plate-fg: #f2b91d; --plate-shadow: #c21e2a; --plate-label: #e9dfc4; background: var(--plate-bg); color: var(--plate-fg); border-radius: 6px; padding: 14px 18px 12px; outline: 1.5px solid color-mix(in srgb, var(--plate-fg) 70%, transparent); outline-offset: -6px; box-shadow: 0 1px 2px rgb(28 26 23 / 0.07), 0 3px 10px rgb(28 26 23 / 0.05); font-family: Hind, system-ui, sans-serif; } .ds-plate-label { color: var(--plate-label); font-size: 14px; font-weight: 700; line-height: 1.2; } .ds-plate-num { display: block; padding-top: 6px; font: 600 56px/0.95 Teko, Hind, sans-serif; letter-spacing: 0.005em; text-shadow: 2px 2px 0 var(--plate-shadow); } .ds-plate-sub { color: var(--plate-label); font-size: 14.5px; margin-top: 2px; } .ds-plate-risky { --plate-bg: #c21e2a; --plate-fg: #ffffff; --plate-shadow: #5e0b12; --plate-label: #ffe0de; }"
+    },
+    {
+      "name": "Score Chip",
+      "kind": "chip",
+      "refersTo": "score-chip",
+      "description": "Miniature plate with the credit score on its band field.",
+      "html": "<span class=\"ds-score ds-score-good\">782</span> <span class=\"ds-score ds-score-watch\">640</span> <span class=\"ds-score ds-score-risky\">300</span>",
+      "css": ".ds-score { display: inline-flex; justify-content: center; align-items: baseline; min-width: 52px; padding: 3px 8px 1px; border-radius: 5px; font: 600 21px/1 Teko, Hind, sans-serif; color: #fff; background: #1c1a17; } .ds-score-good { background: #13603f; } .ds-score-watch { background: #b86e00; } .ds-score-risky { background: #c21e2a; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Confirm, save, paid. Bottle green.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Confirm bill</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 10px; border: 1.5px solid transparent; font: 700 16px/1 Hind, system-ui, sans-serif; cursor: pointer; transition: background 150ms cubic-bezier(0.16,1,0.3,1), transform 120ms cubic-bezier(0.16,1,0.3,1); } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 3px solid #1c1a17; outline-offset: 2px; } .ds-btn-primary { background: #13603f; color: #fff; } .ds-btn-primary:hover { background: #0e4f33; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Confirm on a risky customer: warn, never block.",
+      "html": "<button class=\"ds-btn ds-btn-danger\">Confirm anyway</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 18px; border-radius: 10px; border: 1.5px solid transparent; font: 700 16px/1 Hind, system-ui, sans-serif; cursor: pointer; transition: background 150ms; } .ds-btn:focus-visible { outline: 3px solid #1c1a17; outline-offset: 2px; } .ds-btn-danger { background: #c21e2a; color: #fff; } .ds-btn-danger:hover { background: #a3161f; }"
+    },
+    {
+      "name": "Secondary and Ghost Buttons",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Paper secondary with hairline; underlined ghost, indigo for pool actions; dashed disabled.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Share link</button> <button class=\"ds-btn ds-btn-ghost ds-pool\">Join pool</button> <button class=\"ds-btn ds-btn-secondary\" disabled>Nothing to confirm</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 18px; border-radius: 10px; border: 1.5px solid transparent; font: 700 16px/1 Hind, system-ui, sans-serif; cursor: pointer; transition: background 150ms, border-color 150ms; } .ds-btn:focus-visible { outline: 3px solid #1c1a17; outline-offset: 2px; } .ds-btn-secondary { background: #fff; color: #1c1a17; border-color: #cfd6ce; } .ds-btn-secondary:hover:not(:disabled) { border-color: #66625a; } .ds-btn-ghost { background: transparent; color: #1c1a17; min-height: 40px; padding: 0 10px; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; } .ds-btn-ghost.ds-pool { color: #2a3f8f; } .ds-btn-ghost.ds-pool:hover { background: #e2e7f7; } .ds-btn:disabled { background: transparent; color: #66625a; border: 1.5px dashed #cfd6ce; cursor: not-allowed; }"
+    },
+    {
+      "name": "Filter Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Pill filters; selected is ink with haldi text.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">All <span>22</span></button><button class=\"ds-chip\" aria-pressed=\"false\">Risky <span>4</span></button><button class=\"ds-chip\" aria-pressed=\"false\">Watch <span>6</span></button></div>",
+      "css": ".ds-chips { display: flex; gap: 8px; } .ds-chip { min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1.5px solid #cfd6ce; background: #fff; color: #47443d; font: 700 14.5px/1 Hind, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; } .ds-chip span { font-weight: 400; opacity: 0.8; } .ds-chip[aria-pressed=\"true\"] { background: #1c1a17; color: #f2b91d; border-color: #1c1a17; } .ds-chip:focus-visible { outline: 3px solid #1c1a17; outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "48px paper field; focus is ink border with haldi-wash halo.",
+      "html": "<label class=\"ds-field\"><span>Customer phone</span><input class=\"ds-input\" placeholder=\"98xxxxxx10\"></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font-family: Hind, system-ui, sans-serif; } .ds-field > span { font-size: 14px; font-weight: 700; color: #47443d; } .ds-input { min-height: 48px; padding: 10px 14px; border-radius: 10px; border: 1.5px solid #cfd6ce; background: #fff; font: 400 16px Hind, system-ui, sans-serif; color: #1c1a17; caret-color: #13603f; } .ds-input::placeholder { color: #807b70; } .ds-input:focus { outline: none; border-color: #1c1a17; box-shadow: 0 0 0 3px #fdf1c9; }"
+    },
+    {
+      "name": "Attention List",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Board panel of 60px rows with washed lead icons, meta in band colour and a score chip at the end.",
+      "html": "<div class=\"ds-panel\"><a class=\"ds-row\" href=\"#\"><span class=\"ds-lead ds-lead-risky\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg></span><span class=\"ds-main\"><span class=\"ds-title\">Ramesh Yadav owes ₹5,763</span><span class=\"ds-meta ds-risky\">₹4,352 overdue 56 days</span></span><span class=\"ds-score\">300</span></a><a class=\"ds-row\" href=\"#\"><span class=\"ds-lead ds-lead-indigo\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 20h10\"/><path d=\"M10 20c5.5-2.5.8-6.4 3-10\"/></svg></span><span class=\"ds-main\"><span class=\"ds-title\">Toor Dal is running low</span><span class=\"ds-meta\">6 kg left, reorder at 15</span><span class=\"ds-meta ds-pool\">Join Ravi Super Mart's pool and save ₹519</span></span></a></div>",
+      "css": ".ds-panel { background: #f6f8f4; border: 1.5px solid #cfd6ce; border-radius: 8px; overflow: hidden; font-family: Hind, system-ui, sans-serif; } .ds-row { display: flex; align-items: center; gap: 12px; padding: 13px 14px; min-height: 60px; color: #1c1a17; text-decoration: none; } .ds-row + .ds-row { border-top: 1px solid #cfd6ce; } .ds-row:hover { background: #fff; } .ds-row:focus-visible { outline: 3px solid #1c1a17; outline-offset: -3px; } .ds-lead { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; flex: none; } .ds-lead-risky { background: #fbe3e2; color: #c21e2a; } .ds-lead-indigo { background: #e2e7f7; color: #2a3f8f; } .ds-main { flex: 1; display: flex; flex-direction: column; gap: 1px; min-width: 0; } .ds-title { font-weight: 700; font-size: 16px; } .ds-meta { font-size: 14px; color: #66625a; } .ds-meta.ds-risky { color: #c21e2a; } .ds-meta.ds-pool { color: #2a3f8f; font-weight: 700; } .ds-score { min-width: 52px; text-align: center; padding: 3px 8px 1px; border-radius: 5px; font: 600 21px/1 Teko, Hind, sans-serif; color: #fff; background: #c21e2a; }"
+    },
+    {
+      "name": "Top Bar and Tab Bar",
+      "kind": "nav",
+      "refersTo": "tabbar",
+      "description": "Haldi top bar with ink rule; white tab bar with haldi-deep active tick and raised haldi Bill mic.",
+      "html": "<div class=\"ds-phone\"><header class=\"ds-top\"><div><strong>Sharma Kirana Store</strong><span>12th Main, Indiranagar</span></div></header><div class=\"ds-gap\"></div><nav class=\"ds-tabs\"><a class=\"ds-tab ds-active\" href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/></svg>Home</a><a class=\"ds-tab\" href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2\"/></svg>Udhaar</a><a class=\"ds-tab ds-mic\" href=\"#\"><span class=\"ds-disc\"><svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"12\" rx=\"3\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><path d=\"M12 19v3\"/></svg></span>Bill</a><a class=\"ds-tab\" href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M21 8l-9-5-9 5v8l9 5 9-5z\"/></svg>Stock</a><a class=\"ds-tab\" href=\"#\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"8\" cy=\"12\" r=\"4\"/><circle cx=\"16\" cy=\"12\" r=\"4\"/></svg>Pools</a></nav></div>",
+      "css": ".ds-phone { max-width: 390px; background: #eaeee8; font-family: Hind, system-ui, sans-serif; } .ds-top { height: 56px; display: flex; align-items: center; padding: 0 16px; background: #f2b91d; color: #1c1a17; border-bottom: 2px solid #1c1a17; } .ds-top div { display: flex; flex-direction: column; } .ds-top strong { font: 600 26px/0.9 Teko, Hind, sans-serif; letter-spacing: 0.01em; padding-top: 4px; } .ds-top span { font-size: 12.5px; color: #3d3522; } .ds-gap { height: 40px; } .ds-tabs { height: 68px; background: #fff; border-top: 1px solid #cfd6ce; display: grid; grid-template-columns: repeat(5, 1fr); } .ds-tab { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 12.5px; font-weight: 700; color: #66625a; text-decoration: none; } .ds-tab:hover { color: #1c1a17; } .ds-tab:focus-visible { outline: 3px solid #1c1a17; outline-offset: -3px; } .ds-active { color: #1c1a17; } .ds-active::before { content: \"\"; position: absolute; top: 0; left: 22%; right: 22%; height: 4px; border-radius: 0 0 4px 4px; background: #d9a210; } .ds-mic { margin-top: -22px; } .ds-disc { width: 62px; height: 62px; border-radius: 50%; display: grid; place-items: center; background: #f2b91d; color: #1c1a17; border: 2px solid #1c1a17; box-shadow: 0 2px 4px rgb(28 26 23 / 0.1), 0 10px 28px rgb(28 26 23 / 0.12); transition: transform 160ms cubic-bezier(0.16,1,0.3,1); } .ds-mic:active .ds-disc { transform: scale(0.94); }"
+    },
+    {
+      "name": "Status Pills",
+      "kind": "chip",
+      "refersTo": "status-good",
+      "description": "Band wash pills with band text for order and message states.",
+      "html": "<span class=\"ds-status ds-good\">Paid</span> <span class=\"ds-status ds-watch\">Due soon</span> <span class=\"ds-status ds-risky\">Overdue</span> <span class=\"ds-status ds-indigo\">Pool open</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; font: 700 13px/1.45 Hind, system-ui, sans-serif; } .ds-good { background: #dcefe4; color: #13603f; } .ds-watch { background: #fbecd2; color: #9a5800; } .ds-risky { background: #fbe3e2; color: #c21e2a; } .ds-indigo { background: #e2e7f7; color: #2a3f8f; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Signwriter's Counter",
+    "overview": "The app is the shop's hand-painted signboard brought down to the counter. A kirana's board is enamel on tin: a flat field of haldi yellow or board black, letters cut in a condensed sign face, a painted keyline just inside the edge, a hard offset shadow behind each letter. The system keeps that grammar for the few numbers that matter (sales today, a customer's credit score, udhaar outstanding, rupees saved in a pool) and keeps everything else quiet and standard: a sentence-case Hind list, a 48px button, a thumb-reachable tab bar. One loud thing per screen, read from a metre away; the rest is a tool.\n\nThe ground is a cool lime-washed wall (#eaeee8), not white, and the board-off-white panels sit on it with a hairline. Colour is semantic signwriting: green confirms and means paid or good, red means risky or overdue, amber means watch, indigo means neighbours and pools, haldi owns the shop's own identity (top bar, the mic, the active tab). Density is phone-first and one-handed: 16px gutters, 60px rows, a raised round Bill mic in the centre of the tab bar. On a projector the phone column stays a phone, and the shop's name hangs beside it as a wall sign.\n\nIt refuses the fintech default of white cards and a blue accent on grey, and it must not borrow any Paytm identity (logo, wordmark, brand blue).",
+    "keyCharacteristics": [
+      "Enamel plates: solid field, inset painted keyline, Teko numerals with a 2px hard letter shadow.",
+      "Band colours carry meaning everywhere: plate field, score chip, status pill, row meta, meter fill.",
+      "Haldi top bar with a 2px ink rule; white tab bar with a haldi-deep active tick and a raised haldi mic.",
+      "Hind for all UI text (Latin and Devanagari in one family); Teko only for painted numbers and sign names.",
+      "Lucide line icons at the library's default 2px stroke (the contract named 1.75; the build ships 2), sitting in 40px washed squares at the start of list rows."
+    ],
+    "rules": [
+      { "name": "The Band Is the Meaning Rule", "body": "Green, amber, red and indigo are reserved for good, watch, risky and pools. A band colour never decorates; if it appears, it is saying something about money or risk.", "section": "colors" },
+      { "name": "The Haldi Belongs to the Shop Rule", "body": "Haldi marks the shop's identity and the counter's primary verb (the mic). It is never used for a status, a warning, or a chart series other than \"today\".", "section": "colors" },
+      { "name": "The Two Ambers Rule", "body": "Amber has a field value (amber-field) for plates, chips and meters with white text, and a text value (amber) for type and icons on the amber wash. Do not swap them.", "section": "colors" },
+      { "name": "The Painted Number Rule", "body": "Teko is for numbers and sign names that are meant to be read from across the counter. It never sets a sentence, a button, a label or a heading.", "section": "typography" },
+      { "name": "The Sentence Case Rule", "body": "Labels are sentence-case Hind, never uppercase-tracked. \"Sales today\", not a spaced capital kicker.", "section": "typography" },
+      { "name": "The Flat Panel Rule", "body": "Panels, rows, chips and inputs carry no shadow; they separate by tone and hairline. Shadow is for plates (resting) and floating controls (lifted).", "section": "elevation" }
+    ],
+    "dos": [
+      "Do put at most one plate at the top of a screen, and make it the number the merchant came for.",
+      "Do colour every risk or money signal by band (good green, watch amber, risky red, pools indigo) consistently across plate, chip, pill, meta and meter.",
+      "Do state the money in words beside every number: plate subtitles, \"save ₹X in pool\", \"owes ₹X after this\".",
+      "Do keep tap targets at 44px or more and primary actions at 48px, within thumb reach of the tab bar.",
+      "Do use Hind for every piece of UI text and Teko only for painted numbers and sign names.",
+      "Do use the amber text value (#9a5800) for amber type on washes and the amber field (#b86e00) only for filled surfaces."
+    ],
+    "donts": [
+      "Don't use white cards with a blue accent on grey; the ground is the lime wall and the accents are enamels.",
+      "Don't use any Paytm logo, wordmark or brand blue.",
+      "Don't use haldi or any band colour decoratively.",
+      "Don't add uppercase tracked labels or kickers above headings; labels are sentence-case Hind.",
+      "Don't add box shadows to panels, rows, chips or inputs; only plates and floating controls carry shadow.",
+      "Don't set a heading, button or sentence in Teko."
+    ]
+  }
+}

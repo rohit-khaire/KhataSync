@@ -1,0 +1,41 @@
+{
+  "name": "@khatasync/server",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file=../../.env src/index.ts",
+    "start": "tsx --env-file=../../.env src/index.ts",
+    "start:prod": "tsx src/index.ts",
+    "seed": "tsx --env-file=../../.env src/seed-cli.ts",
+    "smoke:ai": "tsx --env-file=../../.env scripts/smoke-ai.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.11",
+    "@types/pdfkit": "^0.17.7",
+    "@types/qrcode": "^1.5.6",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@khatasync/shared": "*",
+    "cookie-parser": "^1.4.7",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "groq-sdk": "^1.6.0",
+    "jose": "^6.2.18",
+    "msedge-tts": "^2.1.1",
+    "multer": "^2.5.0",
+    "node-cron": "^4.6.0",
+    "pdfkit": "^0.21.0",
+    "qrcode": "^1.5.4",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7"
+  }
+}

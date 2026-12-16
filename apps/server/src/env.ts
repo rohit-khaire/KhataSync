@@ -1,0 +1,16 @@
+export const env = {
+  port: Number(process.env.PORT ?? 4000),
+  databasePath: process.env.DATABASE_PATH ?? './data/khatasync.db',
+  jwtSecret: process.env.JWT_SECRET ?? 'khatasync-dev-secret-change-me',
+  demoOtp: process.env.DEMO_OTP ?? '1234',
+  groqKey: process.env.GROQ_API_KEY ?? '',
+  groqModel: process.env.GROQ_MODEL ?? 'openai/gpt-oss-120b',
+  localSttModel: process.env.LOCAL_STT_MODEL ?? 'base',
+  localSttFallbackModel: process.env.LOCAL_STT_FALLBACK_MODEL ?? 'tiny',
+  merchantBotToken: process.env.TELEGRAM_MERCHANT_BOT_TOKEN ?? '',
+  merchantBotUsername: process.env.TELEGRAM_MERCHANT_BOT_USERNAME ?? 'khatasync_merchant_bot',
+  customerBotToken: process.env.TELEGRAM_CUSTOMER_BOT_TOKEN ?? '',
+  customerBotUsername: process.env.TELEGRAM_CUSTOMER_BOT_USERNAME ?? 'khatasync_customer_bot',
+  telegramDisabled: process.env.TELEGRAM_DISABLED === '1' || process.env.NODE_ENV === 'test',
+  schedulerDisabled: process.env.SCHEDULER_DISABLED === '1' || process.env.NODE_ENV === 'test',
+};
